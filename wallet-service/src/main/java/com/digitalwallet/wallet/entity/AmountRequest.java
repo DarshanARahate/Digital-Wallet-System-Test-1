@@ -1,0 +1,13 @@
+package com.digitalwallet.wallet.entity;
+
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Positive;
+
+import java.math.BigDecimal;
+
+public record AmountRequest(
+        @NotNull(message = "Amount is required")
+        @Positive(message = "Amount must be greater than 0")
+        BigDecimal amount) {
+}
+
